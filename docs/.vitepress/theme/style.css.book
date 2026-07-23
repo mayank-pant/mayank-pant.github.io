@@ -1,0 +1,138 @@
+/* ---- ET Bembo Font ---- */
+
+@font-face {
+  font-family: "et-bembo";
+  src: url("/fonts/et-bembo-roman-line-figures.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "et-bembo";
+  src: url("/fonts/et-bembo-display-italic-old-style-figures.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "et-bembo";
+  src: url("/fonts/et-bembo-bold-line-figures.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "et-bembo";
+  src: url("/fonts/et-bembo-semi-bold-old-style-figures.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---- Book Palette ---- */
+
+:root {
+  --vp-c-brand-1: #8b3a3a;
+  --vp-c-brand-2: #6b2a2a;
+  --vp-c-brand-3: #4a1a1a;
+
+  --vp-home-hero-name-color: #2d2d2d;
+  --vp-home-hero-name-background: none;
+
+  --vp-c-bg: #f5f0e8;
+  --vp-c-bg-alt: #ede5d8;
+  --vp-c-bg-elv: #faf6ef;
+
+  --vp-c-text-1: #2d2d2d;
+  --vp-c-text-2: #5a4a3a;
+  --vp-c-text-3: #8a7a6a;
+
+  --vp-c-border: #d8d0c0;
+  --vp-c-divider: #e0d8c8;
+
+  --vp-badge-info-bg: #ede0d0;
+  --vp-badge-info-text: #5a3a2a;
+}
+
+.dark {
+  --vp-c-bg: #1e1a16;
+  --vp-c-bg-alt: #2a241e;
+  --vp-c-bg-elv: #24201a;
+
+  --vp-c-text-1: #e0d8c8;
+  --vp-c-text-2: #b0a890;
+  --vp-c-text-3: #807860;
+
+  --vp-c-border: #3a342a;
+  --vp-c-divider: #343028;
+
+  --vp-home-hero-name-color: #e0d8c8;
+}
+
+/* ---- Typography ---- */
+
+body {
+  font-family: "et-bembo", Georgia, "Times New Roman", serif;
+  color: var(--vp-c-text-1);
+}
+
+/* ---- Homepage ---- */
+
+.VPHome {
+  padding-bottom: 0 !important;
+}
+
+.VPFeatures {
+  padding: 0 !important;
+}
+
+.VPFeatures .container {
+  max-width: 72rem !important;
+  margin: 0 auto;
+  padding: 0 2rem !important;
+}
+
+.VPFeatures .container .items {
+  display: flex !important;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.VPFeature {
+  border: none !important;
+  border-bottom: 1px solid var(--vp-c-border) !important;
+  border-radius: 0 !important;
+  padding: 1.5rem 0 !important;
+  background: none !important;
+  transition: none !important;
+  max-width: 100% !important;
+}
+
+.VPFeature:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.VPFeature .box-title {
+  font-family: "et-bembo", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: var(--vp-c-brand-1) !important;
+}
+
+.VPFeature:hover .box-title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.VPFeature .box-details {
+  font-family: "et-bembo", Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+  margin-top: 0.5rem;
+}
